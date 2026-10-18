@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dmb5n6yxtcuqa"]
+
+[ext_resource type="Texture2D" uid="uid://vq3md6u2b7b" path="res://Assets/Weapons/knife_placeholder.png" id="1_rq4os"]
+
+[node name="knife" type="Sprite2D" unique_id=1521676542]
+texture = ExtResource("1_rq4os")

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cyv2qax1u36by"]
+
+[ext_resource type="Texture2D" uid="uid://d26dpiy453gcd" path="res://Assets/Weapons/crossbow_placeholder.png" id="1_x3j73"]
+
+[node name="crossbow" type="Sprite2D" unique_id=243967247]
+texture = ExtResource("1_x3j73")

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bjwunhbvso3h2"]
+
+[ext_resource type="Texture2D" uid="uid://c3hs1n0qqahnd" path="res://Assets/Weapons/machete_placeholder.png" id="1_scs46"]
+
+[node name="machete" type="Sprite2D" unique_id=17189522]
+texture = ExtResource("1_scs46")

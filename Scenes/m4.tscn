@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ck8imb01duduk"]
+
+[ext_resource type="Texture2D" uid="uid://cq7s6vhcubi1d" path="res://Assets/Weapons/m4_placeholder.png" id="1_wx2w5"]
+
+[node name="m4" type="Sprite2D" unique_id=31372568]
+texture = ExtResource("1_wx2w5")
