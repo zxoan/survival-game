@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://ck8imb01duduk" path="res://Scenes/m4.tscn" id="3_8xpg0"]
 [ext_resource type="PackedScene" uid="uid://dmb5n6yxtcuqa" path="res://Scenes/knife.tscn" id="3_leqta"]
 [ext_resource type="PackedScene" uid="uid://bjwunhbvso3h2" path="res://Scenes/machete.tscn" id="4_kr5nf"]
-[ext_resource type="PackedScene" uid="uid://cyv2qax1u36by" path="res://Scenes/cossbow.tscn" id="6_kr5nf"]
+[ext_resource type="PackedScene" uid="uid://cyv2qax1u36by" path="res://Scenes/crossbow.tscn" id="6_kr5nf"]
 
 [node name="Node2D" type="Node2D" unique_id=846822723]
 

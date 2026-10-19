@@ -7,8 +7,8 @@ radius = 8.062258
 
 [node name="m1911" type="Area2D" unique_id=1996984774]
 
-[node name="m1911" type="Sprite2D" parent="." unique_id=236074794]
-scale = Vector2(0.6, 0.6)
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=236074794]
+scale = Vector2(-0.6, 0.6)
 texture = ExtResource("1_q003l")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=532487034]

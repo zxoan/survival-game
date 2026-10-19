@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://kle32gdvqps7"]
+
+[sub_resource type="GDScript" id="GDScript_8ghwq"]
+script/source = "extends Node2D
+
+
+# Called when the node enters the scene tree for the first time.
+@onready var sprite: Sprite2D = $Sprite2D
+
+func set_weapon(texture: Texture2D, weapon_scale: Vector2) -> void:
+	sprite.texture = texture
+	sprite.scale = weapon_scale
+"
+
+[node name="WeapoVisual" type="Node2D" unique_id=2132290376]
+script = SubResource("GDScript_8ghwq")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1728881595]

@@ -7,8 +7,8 @@ size = Vector2(20, 6)
 
 [node name="machete" type="Area2D" unique_id=1525536228]
 
-[node name="machete" type="Sprite2D" parent="." unique_id=17189522]
-scale = Vector2(0.3, 0.3)
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=17189522]
+scale = Vector2(-0.3, 0.3)
 texture = ExtResource("1_scs46")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=38171858]

@@ -7,7 +7,7 @@ size = Vector2(40, 14)
 
 [node name="m4" type="Area2D" unique_id=962676162]
 
-[node name="m4" type="Sprite2D" parent="." unique_id=31372568]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=31372568]
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("1_wx2w5")
 

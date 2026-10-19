@@ -42,5 +42,7 @@ process_callback = 0
 position_smoothing_enabled = true
 position_smoothing_speed = 7.0
 
+[node name="WeaponSprite" type="Sprite2D" parent="." unique_id=622050108]
+
 [connection signal="area_entered" from="PickupArea" to="." method="_on_pickup_area_area_entered"]
 [connection signal="area_exited" from="PickupArea" to="." method="_on_pickup_area_area_exited"]
