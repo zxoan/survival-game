@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://dfmd14r3dx7c7"]
 
+[ext_resource type="Script" uid="uid://4pf3wg0geu0a" path="res://Scenes/player.gd" id="1_cvnsp"]
 [ext_resource type="Texture2D" uid="uid://dplfo56mlw301" path="res://Assets/Player/player_placeholder.png" id="1_v0iea"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_66x4v"]
@@ -13,13 +14,33 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_xsk3w"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uuoki"]
+size = Vector2(14, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_66x4v"]
 size = Vector2(14, 32)
 
 [node name="Player" type="CharacterBody2D" unique_id=1488213882]
+script = ExtResource("1_cvnsp")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=773623237]
 sprite_frames = SubResource("SpriteFrames_66x4v")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=63899786]
-shape = SubResource("RectangleShape2D_xsk3w")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=267472408]
+shape = SubResource("RectangleShape2D_uuoki")
+
+[node name="PickupArea" type="Area2D" parent="." unique_id=1597648023]
+
+[node name="PickupHitbox" type="CollisionShape2D" parent="PickupArea" unique_id=1493191023]
+texture_filter = 1
+shape = SubResource("RectangleShape2D_66x4v")
+debug_color = Color(0.85641104, 0.00075873313, 0.8859196, 0.41960785)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1821562970]
+zoom = Vector2(3, 3)
+process_callback = 0
+position_smoothing_enabled = true
+position_smoothing_speed = 7.0
+
+[connection signal="area_entered" from="PickupArea" to="." method="_on_pickup_area_area_entered"]
+[connection signal="area_exited" from="PickupArea" to="." method="_on_pickup_area_area_exited"]

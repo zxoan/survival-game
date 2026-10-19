@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://em3lufasyc6p"]
+
+[ext_resource type="PackedScene" uid="uid://dfmd14r3dx7c7" path="res://Scenes/player.tscn" id="1_phepx"]
+[ext_resource type="PackedScene" uid="uid://2vlx4vchaije" path="res://Scenes/m1911.tscn" id="2_orl8w"]
+[ext_resource type="PackedScene" uid="uid://ck8imb01duduk" path="res://Scenes/m4.tscn" id="3_8xpg0"]
+[ext_resource type="PackedScene" uid="uid://dmb5n6yxtcuqa" path="res://Scenes/knife.tscn" id="3_leqta"]
+[ext_resource type="PackedScene" uid="uid://bjwunhbvso3h2" path="res://Scenes/machete.tscn" id="4_kr5nf"]
+[ext_resource type="PackedScene" uid="uid://cyv2qax1u36by" path="res://Scenes/cossbow.tscn" id="6_kr5nf"]
+
+[node name="Node2D" type="Node2D" unique_id=846822723]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1599176991]
+offset_left = -560.0
+offset_top = -311.0
+offset_right = 598.0
+offset_bottom = 347.0
+color = Color(0.055198565, 0.62805253, 0, 1)
+
+[node name="Player" parent="." unique_id=1488213882 instance=ExtResource("1_phepx")]
+
+[node name="m1911" parent="." unique_id=236074794 instance=ExtResource("2_orl8w")]
+position = Vector2(72, 0)
+
+[node name="knife" parent="." unique_id=1766210101 instance=ExtResource("3_leqta")]
+position = Vector2(73, -39)
+
+[node name="machete" parent="." unique_id=1525536228 instance=ExtResource("4_kr5nf")]
+position = Vector2(80, -24)
+
+[node name="m4" parent="." unique_id=962676162 instance=ExtResource("3_8xpg0")]
+position = Vector2(34, -61)
+
+[node name="crossbow" parent="." unique_id=1515289183 instance=ExtResource("6_kr5nf")]
+position = Vector2(35, -46)

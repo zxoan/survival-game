@@ -2,5 +2,14 @@
 
 [ext_resource type="Texture2D" uid="uid://vq3md6u2b7b" path="res://Assets/Weapons/knife_placeholder.png" id="1_rq4os"]
 
-[node name="knife" type="Sprite2D" unique_id=1521676542]
+[sub_resource type="CircleShape2D" id="CircleShape2D_66x4v"]
+radius = 8.0
+
+[node name="knife" type="Area2D" unique_id=1766210101]
+
+[node name="knife" type="Sprite2D" parent="." unique_id=1521676542]
+scale = Vector2(0.5, 0.5)
 texture = ExtResource("1_rq4os")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1192865302]
+shape = SubResource("CircleShape2D_66x4v")

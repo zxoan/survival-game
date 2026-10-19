@@ -2,5 +2,14 @@
 
 [ext_resource type="Texture2D" uid="uid://cgh4k6vdkd6ry" path="res://Assets/Weapons/m1911_placeholder.png" id="1_q003l"]
 
-[node name="m1911" type="Sprite2D" unique_id=236074794]
+[sub_resource type="CircleShape2D" id="CircleShape2D_66x4v"]
+radius = 8.062258
+
+[node name="m1911" type="Area2D" unique_id=1996984774]
+
+[node name="m1911" type="Sprite2D" parent="." unique_id=236074794]
+scale = Vector2(0.6, 0.6)
 texture = ExtResource("1_q003l")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=532487034]
+shape = SubResource("CircleShape2D_66x4v")

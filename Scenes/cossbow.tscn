@@ -2,5 +2,15 @@
 
 [ext_resource type="Texture2D" uid="uid://d26dpiy453gcd" path="res://Assets/Weapons/crossbow_placeholder.png" id="1_x3j73"]
 
-[node name="crossbow" type="Sprite2D" unique_id=243967247]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_66x4v"]
+size = Vector2(29, 16)
+
+[node name="crossbow" type="Area2D" unique_id=1515289183]
+
+[node name="crossbow" type="Sprite2D" parent="." unique_id=243967247]
+scale = Vector2(0.5, 0.5)
 texture = ExtResource("1_x3j73")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1464018873]
+position = Vector2(-0.5, 0)
+shape = SubResource("RectangleShape2D_66x4v")

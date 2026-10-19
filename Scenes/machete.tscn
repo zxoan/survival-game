@@ -2,5 +2,15 @@
 
 [ext_resource type="Texture2D" uid="uid://c3hs1n0qqahnd" path="res://Assets/Weapons/machete_placeholder.png" id="1_scs46"]
 
-[node name="machete" type="Sprite2D" unique_id=17189522]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cty6o"]
+size = Vector2(20, 6)
+
+[node name="machete" type="Area2D" unique_id=1525536228]
+
+[node name="machete" type="Sprite2D" parent="." unique_id=17189522]
+scale = Vector2(0.3, 0.3)
 texture = ExtResource("1_scs46")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=38171858]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_cty6o")
