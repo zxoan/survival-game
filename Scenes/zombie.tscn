@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://c7m4xbw5iux4m"]
+
+[ext_resource type="Texture2D" uid="uid://dotvi8gqycvph" path="res://Assets/Player/zombie_placeholder.png" id="1_h3kin"]
+[ext_resource type="Script" uid="uid://df1o1clexyu5c" path="res://Scripts/zombie.gd" id="1_n70j1"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_h3kin"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_h3kin")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h3kin"]
+size = Vector2(20, 34)
+
+[node name="zombie" type="CharacterBody2D" unique_id=127940050]
+script = ExtResource("1_n70j1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1090992023]
+sprite_frames = SubResource("SpriteFrames_h3kin")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1209889606]
+shape = SubResource("RectangleShape2D_h3kin")

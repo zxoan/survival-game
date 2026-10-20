@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://dmb5n6yxtcuqa" path="res://Scenes/knife.tscn" id="3_leqta"]
 [ext_resource type="PackedScene" uid="uid://bjwunhbvso3h2" path="res://Scenes/machete.tscn" id="4_kr5nf"]
 [ext_resource type="PackedScene" uid="uid://cyv2qax1u36by" path="res://Scenes/crossbow.tscn" id="6_kr5nf"]
+[ext_resource type="PackedScene" uid="uid://c7m4xbw5iux4m" path="res://Scenes/zombie.tscn" id="7_wc3g0"]
 
 [node name="Node2D" type="Node2D" unique_id=846822723]
 
@@ -19,16 +20,19 @@ color = Color(0.055198565, 0.62805253, 0, 1)
 [node name="Player" parent="." unique_id=1488213882 instance=ExtResource("1_phepx")]
 
 [node name="m1911" parent="." unique_id=236074794 instance=ExtResource("2_orl8w")]
-position = Vector2(72, 0)
+position = Vector2(-52, 3)
 
 [node name="knife" parent="." unique_id=1766210101 instance=ExtResource("3_leqta")]
-position = Vector2(73, -39)
+position = Vector2(93, -62)
 
 [node name="machete" parent="." unique_id=1525536228 instance=ExtResource("4_kr5nf")]
-position = Vector2(80, -24)
+position = Vector2(94, -37)
 
 [node name="m4" parent="." unique_id=962676162 instance=ExtResource("3_8xpg0")]
-position = Vector2(34, -61)
+position = Vector2(-34, -52)
 
 [node name="crossbow" parent="." unique_id=1515289183 instance=ExtResource("6_kr5nf")]
-position = Vector2(35, -46)
+position = Vector2(30, -63)
+
+[node name="zombie" parent="." unique_id=127940050 instance=ExtResource("7_wc3g0")]
+position = Vector2(163, -14)

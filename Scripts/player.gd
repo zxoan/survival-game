@@ -1,5 +1,7 @@
 extends CharacterBody2D
 
+var hitscan = preload("res://Scripts/hitscan_weapons.gd").new()
+
 var speed = 200
 var nearby_weapon: Area2D = null
 var inventory = [null, null, null]
@@ -13,6 +15,12 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(delta: float) -> void:
 	_look_at_mouse()
+	
+	if Input.is_action_just_pressed("shoot"):
+		if weapon_equipped:
+			var weapon_name = inventory[selected_slot]
+			hitscan.shoot(self, get_global_mouse_position(), weapon_name)
+	
 	if Input.is_action_just_pressed("drop_item"):
 		drop_weapon()
 	var input_direction = Input.get_vector("left", "right", "up", "down")
@@ -107,6 +115,7 @@ func get_weapon_scale(weapon_name: String) -> Vector2:
 func _look_at_mouse():
 	var mouse_pos = get_global_mouse_position()
 	$WeaponSprite.look_at(mouse_pos)
+	$WeaponSprite.flip_v = mouse_pos.x < global_position.x
 	
 
 func drop_weapon():
@@ -146,3 +155,4 @@ func drop_weapon():
 
 	# Hide the equipped weapon.
 	$WeaponSprite.texture = null
+	
